@@ -734,10 +734,12 @@ endif
 
 # Tell compiler to tune the performance of the code for a specified
 # target processor
-ifeq ($(cc-name),gcc)
+ifeq  ($(cc-name),gcc)
+KBUILD_CFLAGS += -O3
 KBUILD_CFLAGS += -mcpu=cortex-a76.cortex-a55
 KBUILD_AFLAGS += -mcpu=cortex-a76.cortex-a55
 else ifeq ($(cc-name),clang)
+KBUILD_CFLAGS += -O3
 KBUILD_CFLAGS += -mcpu=cortex-a55
 KBUILD_AFLAGS += -mcpu=cortex-a55
 endif
