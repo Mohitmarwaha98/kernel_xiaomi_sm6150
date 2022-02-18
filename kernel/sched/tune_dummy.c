@@ -19,7 +19,7 @@ struct schedtune {
 
 static struct schedtune
 root_schedtune = {
-	.boost	= 0,
+	.boost	= 5,
 	.prefer_idle = 0,
 	.prefer_high_cap = 0,
 };
